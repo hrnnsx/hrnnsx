@@ -37,7 +37,6 @@
 
 <br>
 <br>
-<br>
 
 <table align="center">
   <tr>
@@ -70,7 +69,51 @@
   </tr>
 </table>
 
+<!-- <br>
 <br>
+
+<table align="center">
+  <tr>
+    <td width="1010">
+      <h3 align="left">Featured Projects:</h3>
+    </td>
+  </tr>
+</table>
+<table align="center" width="1010">
+  <tr>
+    <td width="1010" valign="top">
+      <h4>Libra</h4>
+    	<p>loremipsumdolorsitamet</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>NLIDB - PABI</h4>
+    	<p>loremipsumdolorsitamet</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Goutline</h4>
+    	<p>loremipsumdolorsitamet</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Biteshare</h4>
+    	<p>loremipsumdolorsitamet</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Nukeforce</h4>
+    	<p>loremipsumdolorsitamet</p>
+    </td>
+    <td width="50%" valign="top">
+     <h4>GO Toolkit</h4>
+    	<p>loremipsumdolorsitamet</p>
+    </td>
+  </tr>
+</table> -->
+
 <br>
 <br>
 
@@ -81,10 +124,6 @@
     </td>
   </tr>
 </table>
-
-
-
-
 <table align="center">
   <tr>
     <td width="50%" valign="top">
