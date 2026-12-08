@@ -58,9 +58,9 @@
       <p align="center">
         <br>
         &nbsp;&nbsp;&nbsp;&nbsp;
-        <img src="/metrics-calendar.svg" alt="Metrics" height="140" hspace="20">
+        <img src="/metrics-calendar.svg" alt="Metrics" height="130" hspace="20">
         &nbsp;&nbsp;&nbsp;&nbsp;
-        <img src="/metrics-languages.svg" alt="Metrics" height="120" hspace="20">
+        <img src="/metrics-languages.svg" alt="Metrics" height="130" hspace="20">
         &nbsp;&nbsp;&nbsp;&nbsp;
         <br>
       </p>
